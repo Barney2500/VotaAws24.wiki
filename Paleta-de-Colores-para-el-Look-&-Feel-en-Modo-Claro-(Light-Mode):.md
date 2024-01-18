@@ -9,3 +9,16 @@ Estos son los colores que hemos elegido para nuestro Look & Feel de nuestra web:
 #f39c12 (Naranja): Este color suave se utilizará como acento para resaltar información importante sin indicar necesariamente una acción positiva o negativa.
 
 #ecf0f1 (Gris Azulado Claro): Este color claro se usará para fondos, textos secundarios y elementos menos destacados.
+
+Fuentes:
+
+Cabeceras (Headers):
+
+Font Family: "Poppins", sans-serif
+Tamaño: 28px
+Peso: Semibold
+Texto (Body):
+
+Font Family: "Roboto", sans-serif
+Tamaño: 16px
+Peso: Regular
