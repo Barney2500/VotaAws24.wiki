@@ -10,14 +10,15 @@ Estos son los colores que hemos elegido para nuestro Look & Feel de nuestra web:
 
 #ecf0f1 (Gris Azulado Claro): Este color claro se usará para fondos, textos secundarios y elementos menos destacados.
 
-Fuentes:
+## Fuentes:
 
-Cabeceras (Headers):
+### Cabeceras (Headers):
 
 Font Family: "Poppins", sans-serif
 Tamaño: 28px
 Peso: Semibold
-Texto (Body):
+
+### Texto (Body):
 
 Font Family: "Roboto", sans-serif
 Tamaño: 16px
