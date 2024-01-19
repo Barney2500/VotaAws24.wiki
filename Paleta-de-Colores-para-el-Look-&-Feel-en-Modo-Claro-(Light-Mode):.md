@@ -1,25 +1,25 @@
-Estos son los colores que hemos elegido para nuestro Look & Feel de nuestra web:
+## Estos son los colores que hemos elegido para nuestro Look & Feel de nuestra web:
 
-#3498db (Azul Medio): Se utilizará como color principal para resaltar elementos importantes y botones en la aplicación de votos.
+![image](https://github.com/Barney2500/VotaAws24/assets/122600020/b43fcea5-b7b3-4e0c-bd19-9513e56b75e1)
 
-#2ecc71 (Verde Esmeralda): Este color representará acciones positivas, como confirmaciones o votos afirmativos.
+#32b9be (Azul Medio): Se utilizará como color principal para resaltar elementos importantes y botones en la aplicación de votos.
 
-#e74c3c (Rojo Coral): Se empleará para indicar alertas o acciones negativas, como errores o votos en contra.
+#21FF2A (Verde Esmeralda): Este color representará acciones positivas, como confirmaciones o votos afirmativos.
 
-#f39c12 (Naranja): Este color suave se utilizará como acento para resaltar información importante sin indicar necesariamente una acción positiva o negativa.
+#FF2525 (Rojo Coral): Se empleará para indicar alertas o acciones negativas, como errores o votos en contra.
 
-#ecf0f1 (Gris Azulado Claro): Este color claro se usará para fondos, textos secundarios y elementos menos destacados.
+#FFCD1D (Naranja): Este color suave se utilizará como acento para resaltar información importante sin indicar necesariamente una acción positiva o negativa.
+
+#D9D9D9 (Gris Claro): Este color claro se usará para fondos, textos secundarios y elementos menos destacados.
+
+#272727 (Gris Oscuro): Este color claro será el color contrario al Gris Claro para modo claro y oscuro.
 
 ## Fuentes:
 
 ### Cabeceras (Headers):
 
-Font Family: "Poppins", sans-serif
-Tamaño: 28px
-Peso: Semibold
+Font Family: "Source Sans 3", sans-serif;
 
 ### Texto (Body):
 
-Font Family: "Roboto", sans-serif
-Tamaño: 16px
-Peso: Regular
+Font Family: "Montserrat", sans-serif
